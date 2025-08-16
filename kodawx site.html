@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kodawx - Socials</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://p16-pu-sign-no.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/61d8ff93f0c0045d0ec1daa09cd3865a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=10399&refresh_token=93efe13e&x-expires=1755554400&x-signature=i%2BxbENAMOe2GODdxW5LOVdxVSiE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a" type="image/png">
+  <style>
+    /* --- GLOBAL --- */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(-45deg, #1e1e26, #151520, #0f0f12, #2a2a38);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* --- CARD --- */
+    .card {
+      background: rgba(25, 25, 32, 0.85);
+      backdrop-filter: blur(16px) saturate(200%);
+      -webkit-backdrop-filter: blur(16px) saturate(200%);
+      border-radius: 28px;
+      padding: 60px 50px;
+      max-width: 800px;
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      transition: transform 0.4s ease;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    /* --- AVATAR --- */
+    .avatar {
+      flex-shrink: 0;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, #ff6392, #6c63ff, #00e0ff);
+      box-shadow: 0 0 30px rgba(108,99,255,0.7);
+      animation: pulse 3s infinite;
+    }
+    .avatar img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 25px rgba(108,99,255,0.6); }
+      50% { box-shadow: 0 0 40px rgba(255,99,146,0.8); }
+    }
+
+    /* --- INFO --- */
+    .info {
+      flex: 1;
+      min-width: 250px;
+    }
+    .username {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      margin: 0 0 15px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #ff6392, #6c63ff, #00e0ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shine 6s linear infinite;
+      background-size: 200%;
+    }
+    @keyframes shine {
+      0% { background-position: 0%; }
+      100% { background-position: 200%; }
+    }
+    .bio {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #cfcfcf;
+    }
+
+    /* --- LINKS --- */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      min-width: 260px;
+    }
+    .link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 999px;
+      padding: 16px 24px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #fff;
+      transition: transform 0.25s ease, box-shadow 0.35s ease;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+      position: relative;
+      overflow: hidden;
+    }
+    .link::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 200%;
+      height: 100%;
+      background: rgba(255,255,255,0.15);
+      transform: skewX(-20deg);
+      transition: left 0.5s ease;
+    }
+    .link:hover::before {
+      left: 100%;
+    }
+    .link:hover {
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 10px 28px rgba(0,0,0,0.6);
+    }
+    .icon {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    /* --- COLORS --- */
+    .youtube { background: linear-gradient(135deg, #ff0000, #cc0000); }
+    .tiktok { background: linear-gradient(135deg, #ff0050, #000000); }
+
+    /* --- FOOTER --- */
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: #aaa;
+      letter-spacing: 1px;
+    }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 768px) {
+      .card {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 25px;
+      }
+      .links {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Avatar -->
+    <div class="avatar">
+      <img src="https://p16-pu-sign-no.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/61d8ff93f0c0045d0ec1daa09cd3865a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=10399&refresh_token=93efe13e&x-expires=1755554400&x-signature=i%2BxbENAMOe2GODdxW5LOVdxVSiE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a" alt="Photo de profil">
+    </div>
+
+    <!-- Infos -->
+    <div class="info">
+      <div class="username">kodawx</div>
+      <div class="bio">
+        Kodawx Editor Ae ✨ <br><br>
+        Thank you for your support!
+      </div>
+    </div>
+
+    <!-- Liens -->
+    <div class="links">
+      <a href="https://www.youtube.com/@kodawxx" target="_blank" class="link youtube">
+        kodawx's YouTube
+        <span class="icon">▶️</span>
+      </a>
+      <a href="https://www.tiktok.com/@kodawx_" target="_blank" class="link tiktok">
+        kodawx's TikTok 
+        <span class="icon">🎵</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 kodawx - All rights reserved
+  </footer>
+</body>
+</html>
